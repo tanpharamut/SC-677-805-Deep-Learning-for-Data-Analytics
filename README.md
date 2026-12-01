@@ -272,7 +272,8 @@ SC-677-805-Deep-Learning-for-Data-Analytics/
 ├── EDM-SQL1.pdf               # SQL พื้นฐาน (Enterprise Data Management)
 ├── EDM-SQL2.pdf               # SQL JOIN
 ├── Lab/                       # งานปฏิบัติการ
-│   └── DLDA_Lab0_NumPy.ipynb
+│   ├── DLDA_Lab0_NumPy.ipynb
+│   └── DLDA_Lab05_ClassicalML.ipynb
 ├── Slide/                     # สไลด์บรรยายและเอกสารประกอบ
 │   ├── 0_logistics.pdf
 │   ├── 1_linear_regression.pdf
@@ -288,6 +289,7 @@ SC-677-805-Deep-Learning-for-Data-Analytics/
 | Lab | หัวข้อ | สถานะ |
 | :---: | --- | :---: |
 | 0 | [NumPy for Machine Learning](Lab/DLDA_Lab0_NumPy.ipynb): สร้าง array และรูปร่าง, broadcasting, axis, boolean mask, unique / argmax / argsort, พีชคณิตเชิงเส้น, การสุ่ม | ✅ 136 / 136 |
+| 0.5 | [Classical Machine Learning](Lab/DLDA_Lab05_ClassicalML.ipynb): k-nearest neighbors, decision tree, support vector machine (hinge loss, RBF kernel) และเปรียบเทียบทั้งสามวิธี | ✅ 100 / 100 |
 
 ### Slide
 
