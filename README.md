@@ -273,7 +273,8 @@ SC-677-805-Deep-Learning-for-Data-Analytics/
 ├── EDM-SQL2.pdf               # SQL JOIN
 ├── Lab/                       # งานปฏิบัติการ
 │   ├── DLDA_Lab0_NumPy.ipynb
-│   └── DLDA_Lab05_ClassicalML.ipynb
+│   ├── DLDA_Lab05_ClassicalML.ipynb
+│   └── DLDA_Lab1_Regression.ipynb
 ├── Slide/                     # สไลด์บรรยายและเอกสารประกอบ
 │   ├── 0_logistics.pdf
 │   ├── 1_linear_regression.pdf
@@ -290,6 +291,7 @@ SC-677-805-Deep-Learning-for-Data-Analytics/
 | :---: | --- | :---: |
 | 0 | [NumPy for Machine Learning](Lab/DLDA_Lab0_NumPy.ipynb): สร้าง array และรูปร่าง, broadcasting, axis, boolean mask, unique / argmax / argsort, พีชคณิตเชิงเส้น, การสุ่ม | ✅ 136 / 136 |
 | 0.5 | [Classical Machine Learning](Lab/DLDA_Lab05_ClassicalML.ipynb): k-nearest neighbors, decision tree, support vector machine (hinge loss, RBF kernel) และเปรียบเทียบทั้งสามวิธี | ✅ 100 / 100 |
+| 1 | [Linear Regression, Ridge, and Gradient Descent](Lab/DLDA_Lab1_Regression.ipynb): เมทริกซ์ออกแบบพหุนาม, ค่าสูญเสียกำลังสองเฉลี่ย, สมการปกติ, ridge regression, gradient descent เทียบกับคำตอบรูปปิด และ bias-variance | ✅ 100 / 100 |
 
 ### Slide
 
